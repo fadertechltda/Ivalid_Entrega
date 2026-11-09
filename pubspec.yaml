@@ -1,0 +1,40 @@
+name: ivalid_entrega
+description: "Ivalid Entrega - app dos entregadores do Ivalid."
+publish_to: none
+version: 0.1.0+1
+
+environment:
+  sdk: ^3.11.5
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_localizations:
+    sdk: flutter
+
+  # State Management (mesmo padrão do Ivalid_Flutter)
+  provider: ^6.1.2
+
+  # Typography
+  google_fonts: ^8.0.2
+
+  # Formatação de valores
+  intl: ^0.20.2
+
+  # Localização em tempo real do entregador
+  geolocator: ^14.0.2
+
+  # Login (Supabase Auth) e chamadas à WEB_API, iguais ao Ivalid_Flutter
+  supabase_flutter: ^2.8.0
+  http: ^1.2.2
+
+  # Lembra o protocolo do cadastro enviado (não é segredo)
+  shared_preferences: ^2.3.2
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+
+flutter:
+  uses-material-design: true
