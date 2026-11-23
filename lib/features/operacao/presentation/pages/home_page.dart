@@ -141,6 +141,10 @@ class _CartaoOnline extends StatelessWidget {
                   value: p.online,
                   activeTrackColor: AppColors.greenAccent,
                   thumbColor: const WidgetStatePropertyAll(Colors.white),
+                  inactiveTrackColor: Theme.of(context).colorScheme.outline,
+                  trackOutlineColor: WidgetStatePropertyAll(
+                    Theme.of(context).colorScheme.outline,
+                  ),
                   onChanged: p.entrega != null
                       ? null
                       : (_) => p.alternarOnline(),

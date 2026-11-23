@@ -87,6 +87,10 @@ class CampoData extends StatelessWidget {
           initialDate: _limitar(valor ?? inicial ?? ultima),
           firstDate: primeira,
           lastDate: ultima,
+          // Abre já no campo de digitação (dd/mm/aaaa); o ícone alterna p/ calendário.
+          initialEntryMode: DatePickerEntryMode.input,
+          fieldHintText: 'dd/mm/aaaa',
+          fieldLabelText: rotulo,
         );
         if (escolhida != null) aoMudar(escolhida);
       },
